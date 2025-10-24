@@ -1,1 +1,3 @@
-# GabrielleZeti-Parcial2_PW_SEC02_C2_2025_-00056122-
+# Gabriel Antonio Urquilla Zetino
+seccion 02
+00056122
